@@ -1,0 +1,24 @@
+.git
+airflow_settings.yaml
+astro
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Airflow
+logs/
+airflow.db
+
+# Docker
+minio_data/
+
+# OS
+.DS_Store
+
+# Secrets
+.env
