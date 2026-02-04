@@ -1,0 +1,11 @@
+# 데이터 처리
+pandas>=2.0.0
+numpy
+
+# 유틸리티
+requests
+python-dotenv
+
+# MinIO & AWS 연결 (Airflow 전용)
+apache-airflow-providers-amazon
+minio

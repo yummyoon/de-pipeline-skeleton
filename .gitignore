@@ -1,24 +1,44 @@
+# Version Control
 .git
-airflow_settings.yaml
-astro
+
+# Airflow Core
+airflow.cfg
 airflow-webserver.pid
 webserver_config.py
-airflow.cfg
+airflow_settings.yaml
+astro
+airflow.db
+unittests.cfg
 
-# Python
+# Airflow Logs & Data
+logs/
+celerybeat-schedule
+celerybeat.pid
+
+# Python & Environment
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Airflow
-logs/
-airflow.db
-
-# Docker
-minio_data/
-
-# OS
-.DS_Store
-
-# Secrets
+# Security
 .env
+.env.*
+
+# Project Data (Important for MinIO)
+# Ignore the local 'cloud storage' simulation folder
+data/minio/
+# Ignore processed data, but strictly keep raw sample data if small
+data/processed/
+# Un-comment below if you don't want to commit any raw csv files
+# data/raw/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
